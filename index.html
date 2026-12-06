@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAGE ARENA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu">
+        <h1 class="logo">RAGE <span>ARENA</span></h1>
+        <p class="subtitle">THE ULTIMATE FIGHTING EXPERIENCE</p>
+
+        <div class="selection">
+            <div>
+                <label>OYUNCU 1</label>
+                <select id="playerSelect"></select>
+            </div>
+            <div>
+                <label>OYUNCU 2</label>
+                <select id="enemySelect"></select>
+            </div>
+        </div>
+
+        <button id="startButton">SAVAŞA BAŞLA</button>
+        <p class="menu-info">15 SAVAŞÇI • 1 ARENA • TEK ŞAMPİYON</p>
+    </div>
+
+    <div id="game" class="hidden">
+        <div class="hud">
+            <div class="fighter-hud">
+                <h2 id="playerName">REX</h2>
+                <div class="health"><div id="playerHealth"></div></div>
+                <small>PLAYER 1</small>
+            </div>
+
+            <div class="timer" id="timer">99</div>
+
+            <div class="fighter-hud right">
+                <h2 id="enemyName">KAI</h2>
+                <div class="health"><div id="enemyHealth"></div></div>
+                <small>PLAYER 2</small>
+            </div>
+        </div>
+
+        <div id="arena"></div>
+
+        <div class="controls">
+            <span>A / D : HAREKET</span>
+            <span>W : ZIPLAMA</span>
+            <span>J : YUMRUK</span>
+            <span>K : TEKME</span>
+            <span>L : ÖZEL GÜÇ</span>
+            <span>SPACE : BLOK</span>
+        </div>
+
+        <div id="message"></div>
+        <button id="restartButton">MENÜYE DÖN</button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
